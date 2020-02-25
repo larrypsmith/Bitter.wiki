@@ -36,5 +36,7 @@
 | `rating`    | integer   | not null              |
 | `comments`  | string    |                       |
 
+* `user_id` references `users`
+* `drink_id` references `drinks`
 * index on `user_id`
 * index on `drink_id`
