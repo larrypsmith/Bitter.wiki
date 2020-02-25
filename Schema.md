@@ -24,6 +24,6 @@
 | `brand`     | string    | not null              |
 | `name`      | string    | not null              |
 
-* index on `[brewery, name], unique: true`
+* index on `[brand, name], unique: true`
 
 ## `checkins`
