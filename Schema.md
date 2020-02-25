@@ -19,7 +19,7 @@
 ## `drinks`
 
 | column name | data type | details               |
-|-------------|-----------|-----------------------|
+|:------------|:----------|:----------------------|
 | `id`        | integer   | not null, primary key |
 | `brand`     | string    | not null              |
 | `name`      | string    | not null              |
