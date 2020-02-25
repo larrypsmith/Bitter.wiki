@@ -27,3 +27,14 @@
 * index on `[brand, name], unique: true`
 
 ## `checkins`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `user_id`   | integer   | not null              |
+| `drink_id`  | integer   | not null              |
+| `rating`    | integer   | not null              |
+| `comments`  | string    |                       |
+
+* index on `user_id`
+* index on `drink_id`
