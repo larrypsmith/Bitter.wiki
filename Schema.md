@@ -31,8 +31,8 @@
 | column name | data type | details               |
 |:------------|:----------|:----------------------|
 | `id`        | integer   | not null, primary key |
-| `user_id`   | integer   | not null              |
-| `drink_id`  | integer   | not null              |
+| `user_id`   | integer   | not null, indexed     |
+| `drink_id`  | integer   | not null, indexed     |
 | `rating`    | integer   | not null              |
 | `comments`  | string    |                       |
 
