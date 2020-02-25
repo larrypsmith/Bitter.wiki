@@ -1,1 +1,3 @@
-PLACEHOLDER
+# Database Schema
+
+## `users`
