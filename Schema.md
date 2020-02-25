@@ -1,6 +1,7 @@
 # Database Schema
 
 ## `users`
+
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -16,4 +17,13 @@
 * index on `session_token, unique: true`
 
 ## `drinks`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `brand`     | string    | not null              |
+| `name`      | string    | not null              |
+
+* index on `[brewery, name], unique: true`
+
 ## `checkins`
