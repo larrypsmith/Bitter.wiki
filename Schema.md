@@ -29,7 +29,7 @@
 ## `checkins`
 
 | column name | data type | details               |
-|-------------|-----------|-----------------------|
+|:------------|:----------|:----------------------|
 | `id`        | integer   | not null, primary key |
 | `user_id`   | integer   | not null              |
 | `drink_id`  | integer   | not null              |
