@@ -3,6 +3,6 @@ Welcome to the Bitter wiki!
 Bitter Design Documents
 -----------------------
 
-* Schema
+* [Schema](https://github.com/larrypsmith/Bitter/wiki/Schema)
 
 
