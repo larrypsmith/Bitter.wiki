@@ -1,9 +1,10 @@
 # Database Schema
 
 ## `users`
+
 | coumn name | data type | details |   |   |
 |------------|-----------|---------|---|---|
-| **id**     |           |         |   |   |
+| **id**     |   df      |         |   |   |
 |            |           |         |   |   |
 |            |           |         |   |   |
 ## `drinks`
