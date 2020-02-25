@@ -18,23 +18,29 @@
 
 ## `drinks`
 
-| column name | data type | details               |
-|:------------|:----------|:----------------------|
-| `id`        | integer   | not null, primary key |
-| `brand`     | string    | not null              |
-| `name`      | string    | not null              |
+| column name  | data type | details               |
+|:------------ |:----------|:----------------------|
+| `id`         | integer   | not null, primary key |
+| `company`    | string    | not null              |
+| `name`       | string    | not null              |
+| `type`       | string    | not null              |
+| `subtype`    | string    | not null              |
+| `created at` | datetime  | not null              |
+| `updated at` | datetime  | not null              |
 
 * index on `[brand, name], unique: true`
 
 ## `checkins`
 
-| column name | data type | details               |
-|:------------|:----------|:----------------------|
-| `id`        | integer   | not null, primary key |
-| `user_id`   | integer   | not null, indexed     |
-| `drink_id`  | integer   | not null, indexed     |
-| `rating`    | integer   | not null              |
-| `comments`  | string    |                       |
+| column name  | data type | details               |
+|:------------ |:----------|:----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null, indexed     |
+| `drink_id`   | integer   | not null, indexed     |
+| `rating`     | integer   | not null              |
+| `comments`   | string    |                       |
+| `created at` | datetime  | not null              |
+| `updated at` | datetime  | not null              |
 
 * `user_id` references `users`
 * `drink_id` references `drinks`
