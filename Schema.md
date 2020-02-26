@@ -53,7 +53,7 @@
 | `id`         | integer   | not null, primary key |
 | `user_id`    | integer   | not null, indexed     |
 | `drink_id`   | integer   | not null, indexed     |
-| `rating`     | integer   | not null              |
+| `rating`     | integer   |                       |
 | `comments`   | string    |                       |
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
