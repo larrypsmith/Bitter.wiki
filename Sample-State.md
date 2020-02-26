@@ -17,8 +17,8 @@
       1: {
         id: 1,
         name: "Lagunitas Brewing Company",
-        city: "Petaluma"
-        state: "CA"
+        city: "Petaluma",
+        state: "CA",
         country: "United States"
       },
       2: {
