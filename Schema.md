@@ -21,7 +21,7 @@
 | column name  | data type | details               |
 |:------------ |:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
-| `brand_id`   | string    | not null              |
+| `brand_id`   | integer   | not null              |
 | `name`       | string    | not null              |
 | `type`       | string    | not null              |
 | `subtype`    | string    | not null              |
