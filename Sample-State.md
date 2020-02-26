@@ -47,16 +47,18 @@
     }
     checkins: {
       1: {
+        id: 1,
         user_id: 1,
         drink_id: 2,
         rating: 5,
-        review: "Best beer ever!"
+        body: "Best beer ever!"
       }
       2: {
+        id: 2,
         user_id: 2,
         drink_id: 1,
         rating: 4,
-        review: "Great beer, but it's no Pliny."
+        body: "Great beer, but it's no Pliny."
       }
     }
   },
