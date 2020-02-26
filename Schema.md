@@ -21,14 +21,29 @@
 | column name  | data type | details               |
 |:------------ |:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
-| `company`    | string    | not null              |
+| `brand_id`   | string    | not null              |
 | `name`       | string    | not null              |
 | `type`       | string    | not null              |
 | `subtype`    | string    | not null              |
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
-* index on `[brand, name], unique: true`
+* index on `name`
+* index on `[brand_id, name], unique: true`
+
+## `brands`
+
+| column name  | data type | details                   |
+|:-------------|:----------|:--------------------------|
+| `id`         | integer   | not null, primary key     |
+| `name`       | string    | not null, indexed, unique |
+| `city`       | string    | not null                  |
+| `state`      | string    |                           |
+| `country`    | string    | not null                  |
+| `created at` | datetime  | not null                  |
+| `updated at` | datetime  | not null                  |
+
+* index on `name, unique: true`
 
 ## `checkins`
 
