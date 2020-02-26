@@ -50,13 +50,13 @@
         user_id: 1,
         drink_id: 2,
         rating: 5,
-        comments: "Best beer ever!"
+        comment: "Best beer ever!"
       }
       2: {
         user_id: 2,
         drink_id: 1,
         rating: 4,
-        comments: "Great beer, but it's no Pliny."
+        comment: "Great beer, but it's no Pliny."
       }
     }
   },
