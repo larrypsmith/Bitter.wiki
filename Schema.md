@@ -16,6 +16,20 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+## `brands`
+
+| column name  | data type | details                   |
+|:-------------|:----------|:--------------------------|
+| `id`         | integer   | not null, primary key     |
+| `name`       | string    | not null, indexed, unique |
+| `city`       | string    | not null                  |
+| `state`      | string    |                           |
+| `country`    | string    | not null                  |
+| `created at` | datetime  | not null                  |
+| `updated at` | datetime  | not null                  |
+
+* index on `name, unique: true`
+
 ## `drinks`
 
 | column name  | data type | details               |
@@ -31,20 +45,6 @@
 * `brand_id` references `brands`
 * index on `name`
 * index on `[brand_id, name], unique: true`
-
-## `brands`
-
-| column name  | data type | details                   |
-|:-------------|:----------|:--------------------------|
-| `id`         | integer   | not null, primary key     |
-| `name`       | string    | not null, indexed, unique |
-| `city`       | string    | not null                  |
-| `state`      | string    |                           |
-| `country`    | string    | not null                  |
-| `created at` | datetime  | not null                  |
-| `updated at` | datetime  | not null                  |
-
-* index on `name, unique: true`
 
 ## `checkins`
 
