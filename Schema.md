@@ -54,7 +54,7 @@
 | `user_id`    | integer   | not null, indexed     |
 | `drink_id`   | integer   | not null, indexed     |
 | `rating`     | integer   |                       |
-| `review`     | string    |                       |
+| `body`       | string    |                       |
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
