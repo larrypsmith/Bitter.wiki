@@ -65,7 +65,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    checkinForm: ["Rating cannot be blank"]
+    checkinForm: ["Drink name cannot be blank"]
   },
   session: { currentUserId: 2 }
 }
