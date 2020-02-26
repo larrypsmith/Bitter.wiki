@@ -28,6 +28,7 @@
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
+* `brand_id` references `brands`
 * index on `name`
 * index on `[brand_id, name], unique: true`
 
