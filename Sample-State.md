@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     users: {
       1: {
@@ -67,4 +68,5 @@
     checkinForm: ["Rating cannot be blank"]
   },
   session: { currentUserId: 2 }
-}```
+}
+```
