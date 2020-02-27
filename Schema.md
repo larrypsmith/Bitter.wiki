@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `brands`
+## `breweries`
 
 | column name  | data type | details                   |
 |:-------------|:----------|:--------------------------|
@@ -31,12 +31,12 @@
 
 * index on `name, unique: true`
 
-## `drinks`
+## `beers`
 
 | column name  | data type | details               |
 |:------------ |:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
-| `brand_id`   | integer   | not null              |
+| `brewery_id` | integer   | not null              |
 | `name`       | string    | not null              |
 | `type`       | string    | not null              |
 | `subtype`    | string    | not null              |
@@ -46,9 +46,9 @@
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
-* `brand_id` references `brands`
+* `brewery_id` references `breweries`
 * index on `name`
-* index on `[brand_id, name], unique: true`
+* index on `[brewery_id, name], unique: true`
 
 ## `checkins`
 
@@ -56,13 +56,13 @@
 |:------------ |:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
 | `user_id`    | integer   | not null, indexed     |
-| `drink_id`   | integer   | not null, indexed     |
+| `beer_id`    | integer   | not null, indexed     |
 | `rating`     | integer   |                       |
 | `body`       | string    |                       |
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
 * `user_id` references `users`
-* `drink_id` references `drinks`
+* `beer_id` references `beers`
 * index on `user_id`
-* index on `drink_id`
+* index on `beer_id`
