@@ -39,6 +39,9 @@
 | `name`       | string    | not null              |
 | `type`       | string    | not null              |
 | `subtype`    | string    | not null              |
+| `abv`        | integer   | not null              |
+| `ibu`        | integer   | not null              |
+| `description`| string    | not null              |
 | `created at` | datetime  | not null              |
 | `updated at` | datetime  | not null              |
 
