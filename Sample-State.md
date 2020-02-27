@@ -1,4 +1,4 @@
-```Javascript
+```Ruby
 {
   entities: {
     users: {
