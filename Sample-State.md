@@ -11,7 +11,7 @@
         username: "cider_guy62",
       }
     },
-    brands: {
+    breweries: {
       1: {
         id: 1,
         name: "Lagunitas Brewing Company",
@@ -29,10 +29,10 @@
         description: "An awesome brewery in Santa Rosa"
       }
     },
-    drinks: {
+    beers: {
       1: {
         id: 1,
-        brand_id: 1,
+        brewery_id: 1,
         name: "A Little Sumpin' Sumpin' Ale",
         type: "Wheat Beer",
         subtype: "American Pale Wheat",
@@ -42,7 +42,7 @@
       },
       2: {
         id: 2,
-        brand_id: 2,
+        brewery_id: 2,
         name: "Pliny the Elder",
         type: "IPA",
         subtype: "Imperial / Double",
@@ -55,14 +55,14 @@
       1: {
         id: 1,
         user_id: 1,
-        drink_id: 2,
+        beer_id: 2,
         rating: 5,
         body: "Best beer ever!"
       }
       2: {
         id: 2,
         user_id: 2,
-        drink_id: 1,
+        beer_id: 1,
         rating: 4,
         body: "Great beer, but it's no Pliny."
       }
