@@ -11,8 +11,13 @@
 
 ### `session`
 
-* `POST` - log in
-* `DELETE` - log out
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### `breweries`
+
+* `GET /api/breweries` - returns all breweries
+* `GET /api/breweries/:id` - returns a single brewery
 
 ### `checkins`
 
@@ -21,5 +26,3 @@
 * `POST /api/checkins` - creates a checkin
 * `PATCH /api/checkins/:id` - edit a checkin
 * `DELETE /api/checkins/:id` - destroy a checkin
-
-
