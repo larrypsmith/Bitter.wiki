@@ -20,7 +20,7 @@ The following routes, defined in `App`, render components between `NavBar` and `
   * `ProfileComponent`
   * `CheckinIndex`
     * `CheckinIndexItem`
-* `/breweries/
+* `/breweries/`
   * `BreweryIndex`
     * `BreweryIndexItem`
 * `/breweries/:id`
