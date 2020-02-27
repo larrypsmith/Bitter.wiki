@@ -5,12 +5,10 @@
       1: {
         id: 1,
         username: "beer_lover142",
-        checkins: [1, 3, 5]
       },
       2: {
         id: 2,
         username: "cider_guy62",
-        checkins: [2, 4]
       }
     },
     brands: {
