@@ -50,7 +50,7 @@
         ibu: 100,
         description: "A true leader in the hop-wars of the west coast."
       }
-    }
+    },
     checkins: {
       1: {
         id: 1,
