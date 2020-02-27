@@ -19,7 +19,8 @@
         name: "Lagunitas Brewing Company",
         city: "Petaluma",
         state: "CA",
-        country: "United States"
+        country: "United States",
+        description: "A great brewery in Petaluma"
       },
       2: {
         id: 2,
@@ -27,6 +28,7 @@
         city: "Windsor",
         state: "CA",
         country: "United States"
+        description: "An awesome brewery in Santa Rosa"
       }
     },
     drinks: {
@@ -35,7 +37,10 @@
         brand_id: 1,
         name: "A Little Sumpin' Sumpin' Ale",
         type: "Wheat Beer",
-        subtype: "American Pale Wheat"
+        subtype: "American Pale Wheat",
+        abv: 7.5,
+        ibu: 64,
+        description: "Way smooth and silky with a nice wheatly-esque-ish-ness.
       },
       2: {
         id: 2,
@@ -43,6 +48,9 @@
         name: "Pliny the Elder",
         type: "IPA",
         subtype: "Imperial / Double",
+        abv: 8,
+        ibu: 100,
+        description: "A true leader in the hop-wars of the west coast."
       }
     }
     checkins: {
