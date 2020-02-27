@@ -16,15 +16,22 @@ The following routes, defined in `App`, render components between `NavBar` and `
 * `/feed`
   * `CheckinIndex`
     * `CheckinIndexItem`
-* `/users/:userId`
+* `/users/:id`
   * `ProfileComponent`
   * `CheckinIndex`
     * `CheckinIndexItem`
+* `/breweries/
+  * `BreweryIndex`
+    * `BreweryIndexItem`
+* `/breweries/:id`
+  * `BreweryComponent`
+  * `BeerIndex`
+    * `BeerIndexItem`
 * `/checkins/new`
   * `CheckinForm`
-* `/checkins/:checkinId`
+* `/checkins/:id`
   * `CheckinShow`
-* `/checkins/:checkinId/edit`
+* `/checkins/:id/edit`
   * `CheckinForm`
 
 
