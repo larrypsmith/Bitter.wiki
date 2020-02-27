@@ -22,9 +22,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `CheckinIndexItem`
 * `/checkins/new`
   * `CheckinForm`
-* `/checkins/:checkinId
+* `/checkins/:checkinId`
   * `CheckinShow`
-* `/checkins/:checkinId/edit
+* `/checkins/:checkinId/edit`
   * `CheckinForm`
 
 
