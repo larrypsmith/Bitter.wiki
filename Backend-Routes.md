@@ -6,7 +6,7 @@
 
 ### `users`
 
-* `GET /api/user/:id` - returns info for user's profile page
+* `GET /api/users/:id` - returns info for user's profile page
 * `POST /api/users` - sign up
 
 ### `session`
