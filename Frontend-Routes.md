@@ -13,7 +13,7 @@ The following routes, defined in `App`, render components between `NavBar` and `
   * `SessionForm`
 * `/signup`
   * `UserForm`
-* `/feed`
+* `/home`
   * `CheckinIndex`
     * `CheckinIndexItem`
 * `/users/:id`
