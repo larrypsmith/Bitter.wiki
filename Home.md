@@ -1,5 +1,7 @@
 Welcome to the Bitter wiki!
 
+[Live Link](https://bitterapp.herokuapp.com/#/)
+
 # Bitter Design Documents
 
 * [Backend Routes](https://github.com/larrypsmith/Bitter/wiki/Backend-Routes)
