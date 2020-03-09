@@ -8,20 +8,20 @@ Bitter, an Untappd clone, is a social media application that allows users to pub
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating checkins)
 
-### 3. Breweries (04/03/2020, 1 day)
+### 3. Breweries (03/05/2020, 1 day)
 
 * Users can see a list of breweries
 * Each brewery has a public profile with a list of their beers
 
-### 4. Profile (04/02/2020, 1 day)
+### 4. Profile (03/06/2020, 1 day)
 
 * Users have public profiles of their own checkins
 
-### 5. Checkins (03/05/2018, 2 days)
+### 5. Checkins (03/09/2020, 2 days)
 
 * Logged in users can create checkins
 * Users can view a list of global checkins
 * Logged in users can edit their existing checkins
 * Logged in users can delete their checkins
 
-### 6. Production README (04/04/2020, 0.5 days)
+### 6. Production README (03/11/2020, 0.5 days)
