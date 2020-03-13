@@ -3,9 +3,8 @@ Components are organized as follows:
   * `App`
     * `NavBar`
     * (main component goes here)
-    * `Footer`
 
-The following routes, defined in `App`, render components between `NavBar` and `Footer`:
+The following routes, defined in `App`, render components that take up the full page:
 
 * `/`
   * `Splash`
@@ -13,28 +12,20 @@ The following routes, defined in `App`, render components between `NavBar` and `
   * `SessionForm`
 * `/signup`
   * `UserForm`
+
+The following routes, defined in `App`, render components between `NavBar` and `Footer`:
+
 * `/home`
   * `CheckinIndex`
-    * `CheckinIndexItem`
+    * `Checkin`s
 * `/users/:id`
   * `ProfileComponent`
   * `CheckinIndex`
-    * `CheckinIndexItem`
+    * `Checkin`s
 * `/breweries/`
   * `BreweryIndex`
-    * `BreweryIndexItem`
+    * `Brewery`s
 * `/breweries/:id`
-  * `BreweryComponent`
+  * `Brewery`
   * `BeerIndex`
-    * `BeerIndexItem`
-* `/checkins/new`
-  * `CheckinForm`
-* `/checkins/:id`
-  * `CheckinShow`
-* `/checkins/:id/edit`
-  * `CheckinForm`
-
-
-
-
-
+    * `Beer`s
